@@ -1,0 +1,39 @@
+{
+  "name": "rust-clan-bot",
+  "version": "1.0.0",
+  "description": "Self-hosted Discord clan bot for Rust communities — clans, panels, server status, tickets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/rust-clan-bot.git"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "rust",
+    "clan",
+    "game-server"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "deploy-commands": "tsx src/deploy-commands.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7",
+    "gamedig": "^5.1.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
